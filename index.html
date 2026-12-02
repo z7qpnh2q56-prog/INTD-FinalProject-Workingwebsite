@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sky Scene</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <h1 class="site-title">Sky Scene</h1>
+    <nav class="site-nav" aria-label="Main">
+      <a href=" ">WHAT</a >
+      <a href="#who">WHO</a >
+      <a href="#remix">REMIX</a >
+      <a href="#how">HOW</a >
+      <a href="#displays">DISPLAYS</a >
+    </nav>
+  </header>
+
+  <main>
+
+    <!--  placeholder  -->
+  
+    <div class="hero-images">
+      <img src="image/image1.jpg" alt="Sky Sense image">
+      <img src="image/image2.jpg" alt="Sky Sense image">
+    </div>
+
+    <!-- Intro -->
+    <section class="band band-dark intro">
+      <div class="inner">
+        <h2 class="intro-title">Sky Sense</h2>
+        <p>Sky Sense is a real-time temperature and humidity monitor designed for both indoor and outdoor use, allowing users to easily track environmental conditions. It helps users make informed adjustments to their surroundings, whether maintaining suitable growing conditions for plants or managing indoor humidity for personal comfort.</p >
+      </div>
+    </section>
+
+    <!--  What it is -->
+    <section id="what" class="inner split split-text-left">
+      <div class="text">
+        <h2 class="bar-heading">What it is</h2>
+        <p>Simply put, SkySense is a real-time temperature and humidity monitor that measures current temperature and humidity levels and displays them on its screen. It can be used outdoors—for example, when you don’t want to go outside but want to know the outdoor temperature—as well as indoors—for example, in a greenhouse, where you want to check whether the current temperature and humidity are suitable for crop growth. Additionally, by monitoring humidity data, you can adjust the overall humidity in a room, which can also be helpful for people with certain skin conditions.</p >
+      </div>
+      <div class="image-container">
+        <p class="caption caption-right">Photo of our product</p >
+       <img src="image/image3.jpg" alt="Sky Sense image">
+      </div>
+    </section>
+
+    <!-- Who it is for -->
+    <section id="who" class="band band-dark">
+      <div class="inner split split-image-left">
+        <div class="image-container">
+          <p class="caption">Greenhouse, photo from online</p >
+         <img src="image/image4.jpg" alt="Sky Sense image">
+        </div>
+        <div class="text">
+          <h2 class="bar-heading bar-light">Who it is for</h2>
+          <h3 class="sub-heading">User Scenario and Product Value</h3>
+          <p>For example, in this scenario, our users are greenhouse staff or simply plant enthusiasts who want to grow tropical plants such as bananas, papayas, and vanilla, and they know that these crops need to be kept in a space where the temperature remains at or above 20 degrees for an extended period to grow healthily. Therefore, they need a temperature and humidity monitor that can help them track these conditions in real time—ideally one that directly alerts them if the indoor temperature falls outside this range. That’s why they use Skysense: in addition to displaying temperature and humidity, Skysense features an orange light that illuminates when the temperature is between 20 and 30 degrees, clearly indicating whether the current indoor temperature is suitable for these plants to grow.</p >
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-mid">
+      <div class="inner split split-text-left">
+        <div class="text">
+          <h3 class="sub-heading">Daily Use and Environmental Monitoring</h3>
+          <p>Every morning, when staff enter the greenhouse, they first check the real-time temperature and humidity displayed on the Skysense to assess the current environmental conditions. During the day, as outdoor temperatures and weather conditions change, the temperature inside the greenhouse may also fluctuate. Staff do not need to repeatedly take measurements with other devices; by simply observing the Skysense display and indicator lights, they can quickly determine whether the current temperature is within the optimal range. If the temperature falls outside this range, they can take timely action, such as adjusting ventilation or turning on heating equipment.</p >
+        </div>
+        <div class="image-container">
+          <p class="caption caption-right">Greenhouse, photo from online</p >
+           <img src="image/image5.jpg" alt="Sky Sense image">
+        </div>
+      </div>
+    </section>
+
+    <!--  The Remix  -->
+    <section id="remix" class="inner split split-image-left remix">
+      <div class="stack">
+        <div class="image-container">
+          <p class="caption">Testing the second project individually</p >
+          <img src="image/image6.jpg" alt="Sky Sense image">
+        </div>
+        <div class="image-container">
+          <p class="caption">Testing the first project individually</p >
+         
+        </div>
+      </div>
+      <div class="text">
+        <h2 class="bar-heading">The Remix</h2>
+        <p>We combined the third project, “Skin Temperature Detection,” with the eleventh project, “Screen Display.” For the skin temperature detector, since our design is similar to the temperature detection setup, I believe that—since both display temperature on a computer—we can reference the Arduino Wire connection method used in the skin temperature detection project, simply replacing the skin temperature sensor with a temperature and humidity sensor. At the same time, we can directly reuse the code, requiring only minor modifications to the temperature and humidity detection sections and the LED sections. As for the screen display unit, since the screen connection is quite complex—requiring more than ten wires—we can borrow the wiring method and code from that project.</p >
+      </div>
+    </section>
+
+    <!-- How it was made -->
+    <section id="how" class="inner how">
+      <h2 class="bar-heading">How it was made</h2>
+      <p>Finally, by combining these elements, we’ll achieve the desired result. In our design, considering the potential use case of a greenhouse, we chose to create a flower to align with our vision. We initially selected a flower with a spiral mechanism, where turning a knob at the base would open or close the petals. We also left sufficient space inside the base for the Arduino board, breadboard, and sensors. Ventilation holes were added to prevent heat and humidity from building up during testing. However, we later discovered that the spiral mechanism would be too difficult to fabricate within our available time. Therefore, we decided to 3D print the flower instead. We also chose to complete the electronic connections and coding before designing the base, since the dimensions of the components would determine the size of the final structure. For the temperature and humidity sensor, the connections were:</p >
+
+      <ul class="wiring-list">
+        <li>Left: S—A5</li>
+        <li>Center: + 5V</li>
+        <li>Right: -—GND</li>
+      </ul>
+
+      <p>Challenges and Troubleshooting: During testing, the LCD screen initially displayed only white squares instead of numbers. We isolated the LCD code to test the display separately. After inspecting the connections, I discovered that some jumper wires were too short to establish proper contact. Replacing them with suitable wires solved the problem, and the temperature and humidity readings appeared successfully. Another issue was that the LEDs did not respond as expected. After checking the circuit and consulting Bobi, I discovered that I had misunderstood which breadboard rows were electrically connected. There were also problems with the orientation of the LEDs and resistors. I rewired the entire mini breadboard, and the LEDs finally worked correctly. Finally, we measured the dimensions, used laser cutting to create the base, and mounted the 3D-printed flower component for testing and product demonstration.</p >
+    </section>
+
+    <!-- Arduino Wiring  -->
+    <section class="wiring">
+      <div class="wiring-images">
+        <img src="image/image8.jpg" alt="Sky Sense image">
+          <img src="image/image9.jpg" alt="Sky Sense image">
+      </div>
+      <div class="band band-dark wiring-caption">
+        <div class="inner">
+          <h3 class="sub-heading">Arduino Wiring</h3>
+          <p>The images above show all of our Arduino-related wiring connections. Some of them were modified later. Please scroll down to see more photos.</p >
+        </div>
+      </div>
+    </section>
+
+    <!-- Other Displays -->
+    <section id="displays" class="inner displays">
+      <h2 class="bar-heading">Other Displays</h2>
+      <div class="display-grid">
+        <div class="image-container">
+          <p class="caption">Laser cutting process</p >
+          <img src="image/image10.jpg" alt="Sky Sense image">
+        </div>
+        <div class="image-container">
+          <p class="caption">3D printing process</p >
+          <img src="image/image11.jpg" alt="Sky Sense image">
+        </div>
+        <div class="image-container">
+          <p class="caption">Story Board</p >
+          <img src="image/image12.jpg" alt="Sky Sense image">
+        </div>
+        <div class="image-container">
+          <p class="caption">First sketch</p >
+          <!--  images/first-sketch.jpg  600x400 -->
+          <img src="image/image13.jpg" alt="Sky Sense image">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="inner">
+      <p><strong>Page by:</strong> Lina Zhang. Device made with Sissi Xu</p >
+      <p>INTD-216, Emily Carr University, Fall 2026</p >
+      <p>Hand coded in HTML and CSS</p >
+      <p><a href="https://github.com/">Source for Github</a ></p >
+    </div>
+  </footer>
+
+</body>
+</html>
